@@ -94,7 +94,7 @@ const data = AddressCookies.unpack('https://example.com/#as.score=5');
 ### Run locally
 
 ```bash
-git clone https://github.com/vbtronic/address_cookies.git
+git clone https://github.com/Bruncsoft/address_cookies.git
 cd address_cookies
 ```
 
@@ -108,8 +108,11 @@ python3 -m http.server 8080
 npx serve .
 ```
 
-- Demo: [http://localhost:8080/demo/](http://localhost:8080/demo/)
-- Tests: [http://localhost:8080/tests/](http://localhost:8080/tests/)
+With the Python command running, open these on the same computer. They do not work before you
+start it:
+
+- Demo: `http://localhost:8080/demo/`
+- Tests: `http://localhost:8080/tests/`
 
 You can also open the files directly via `file://` — most browsers support this without a server.
 
