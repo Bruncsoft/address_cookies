@@ -125,6 +125,7 @@ Need help integrating Address Cookies, building cookie-free static sites, or wan
 
 ## License
 
-MIT License — © 2026 Viktor Brunclík
+MIT License — © 2026 Bruncsoft\
+Created by Viktor Brunclík
 
 [bruncsoft.com](https://bruncsoft.com) · [vbtronic.com](https://vbtronic.com)

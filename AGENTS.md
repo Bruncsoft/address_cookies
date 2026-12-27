@@ -15,7 +15,7 @@ address-share.js            — AddressShare library, no limit
 address-share-limited.js    — AddressShare with 2000-character total URL limit
 demo/index.html             — demo site: math quiz + AddressShare sharing
 tests/index.html            — browser-based test suite (auto-runs on open)
-LICENSE                     — MIT 2026 Viktor Brunclík
+LICENSE                     — MIT 2026 Bruncsoft, created by Viktor Brunclík
 README.md                   — public documentation
 AGENTS.md                   — this file
 ```
